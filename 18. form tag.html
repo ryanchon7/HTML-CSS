@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Tag</title>
+    <style>
+      @font-face {
+        font-family: "GMarketSans";
+        src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff")
+          format("woff");
+        font-weight: 300;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "GMarketSans";
+        src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff")
+          format("woff");
+        font-weight: 500;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "GMarketSans";
+        src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff")
+          format("woff");
+        font-weight: 700;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+        font-family: GMarketSans;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: #f2f2f2;
+        padding: 40px;
+      }
+      main {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      label {
+        font-weight: bold;
+        margin-bottom: 5px;
+      }
+      label.title {
+        width: 150px;
+      }
+      input,
+      select,
+      textarea,
+      button {
+        padding: 10px;
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+      input[type="radio"],
+      input[type="checkbox"] {
+        width: auto;
+        margin-right: 7px;
+      }
+      .form-group {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      input[type="color"] {
+        width: 50px;
+        height: 40px;
+        padding: 0;
+        border: none;
+      }
+      fieldset {
+        border: 1px solid #ccc;
+        padding: 15px;
+        border-radius: 8px;
+      }
+      legend {
+        font-weight: bold;
+      }
+      button {
+        background-color: #4caf50;
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+      button:hover {
+        background-color: #45a049;
+      }
+      .footer-text {
+        text-align: center;
+        font-size: 0.9rem;
+        margin-top: 20px;
+        color: #777;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sign Up</h1>
+      <form action="/signup" method="post">
+        <div class="form-group">
+          <label for="userid" class="title">Username:</label>
+          <input
+            type="text"
+            maxlength="20"
+            name="userid"
+            id="userid"
+            placeholder="Enter your username"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="userpw" class="title">Password:</label>
+          <input
+            type="password"
+            maxlength="20"
+            name="userpw"
+            id="userpw"
+            placeholder="Enter your password"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="title">Email:</label>
+          <input
+            type="email"
+            maxlength="100"
+            name="email"
+            id="email"
+            placeholder="Enter your email"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="hp" class="title">Phone:</label>
+          <input
+            type="tel"
+            maxlength="15"
+            name="hp"
+            id="hp"
+            placeholder="Enter your phone number"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="birth" class="title">Date of Birth:</label>
+          <input type="date" id="birth" name="birth" />
+        </div>
+
+        <div class="form-group">
+          <label class="title">Gender:</label>
+          <label for="male">Male</label>
+          <input type="radio" name="gender" value="male" id="male" />
+          <label for="female">Female</label>
+          <input type="radio" name="gender" value="female" id="female" />
+        </div>
+
+        <div class="form-group">
+          <label for="color" class="title">Favorite Color:</label>
+          <input type="color" id="color" name="color" />
+        </div>
+
+        <div class="form-group">
+          <label for="region" class="title">Region:</label>
+          <select name="region" id="region">
+            <option value="">--Select--</option>
+            <option value="Seoul">Seoul</option>
+            <option value="Busan">Busan</option>
+            <option value="Daejeon">Daejeon</option>
+            <option value="Incheon">Incheon</option>
+            <option value="Gyeonggi">Gyeonggi</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>Areas of Interest</legend>
+          <label for="html">HTML</label>
+          <input type="checkbox" name="interest" value="HTML" id="html" />
+          <label for="css">CSS</label>
+          <input type="checkbox" name="interest" value="CSS" id="css" />
+          <label for="javascript">JavaScript</label>
+          <input
+            type="checkbox"
+            name="interest"
+            value="JavaScript"
+            id="javascript"
+          />
+          <label for="react">React</label>
+          <input type="checkbox" name="interest" value="React" id="react" />
+          <label for="nodejs">Node.js</label>
+          <input type="checkbox" name="interest" value="Node.js" id="nodejs" />
+        </fieldset>
+
+        <div class="form-group">
+          <label for="intro" class="title">Self Introduction:</label>
+          <textarea
+            name="intro"
+            id="intro"
+            placeholder="Write a short self-introduction"
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="file" class="title">Profile Picture:</label>
+          <input type="file" id="file" name="file" />
+        </div>
+
+        <button type="submit">Sign Up</button>
+        <button type="reset">Reset</button>
+        <button type="button">Click Me</button>
+
+        <p class="footer-text">
+          Already have an account? <a href="#">Log In</a>
+        </p>
+      </form>
+    </main>
+  </body>
+</html>

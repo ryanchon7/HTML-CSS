@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Background</title>
+    <style>
+      html {
+        background: url(./images/scenery1.jpg) no-repeat fixed center/cover;
+      }
+
+      div {
+        background-color: gold;
+        background-image: url(./winter1.png);
+        width: 50%;
+        height: 300px;
+        padding: 20px;
+        border: 3px dotted red;
+        margin-bottom: 20px;
+        background-repeat: no-repeat;
+      }
+
+      #bg1 {
+        background-position: center;
+      }
+
+      #bg2 {
+        background-position: right bottom;
+      }
+
+      #bg3 {
+        background-position: 30% 100px;
+      }
+
+      #bg4 {
+        width: 150px;
+        height: 100px;
+        /* If the image is larger than the background,
+           it will be resized proportionally to fit */
+        background-size: cover;
+        background-position: center center;
+      }
+
+      #bg5 {
+        width: 400px;
+        height: 300px;
+        /* If the image is smaller than the background,
+           it will be enlarged proportionally to fit */
+        background-size: contain;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="bg1">
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum numquam
+        amet, necessitatibus laboriosam autem soluta illum officiis molestias
+        earum rerum reprehenderit natus obcaecati quasi explicabo blanditiis
+        ipsam atque, illo totam?
+      </p>
+    </div>
+    <div id="bg2">
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum numquam
+        amet, necessitatibus laboriosam autem soluta illum officiis molestias
+        earum rerum reprehenderit natus obcaecati quasi explicabo blanditiis
+        ipsam atque, illo totam?
+      </p>
+    </div>
+    <div id="bg3">
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum numquam
+        amet, necessitatibus laboriosam autem soluta illum officiis molestias
+        earum rerum reprehenderit natus obcaecati quasi explicabo blanditiis
+        ipsam atque, illo totam?
+      </p>
+    </div>
+    <div id="bg4"></div>
+    <div id="bg5"></div>
+  </body>
+</html>

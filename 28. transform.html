@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Individual Transform Examples</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 30px;
+      }
+
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: skyblue;
+        transition: transform 0.4s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: white;
+        border-radius: 10px;
+      }
+
+      .box:hover {
+        cursor: pointer;
+      }
+
+      /* Apply different transform effects to each box */
+      .translate:hover {
+        transform: translate(40px, 20px);
+      }
+
+      .rotate:hover {
+        transform: rotate(45deg);
+      }
+
+      .scale:hover {
+        transform: scale(1.5);
+      }
+
+      .skew:hover {
+        transform: skew(20deg, 10deg);
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Different Transform Effects on Each Shape</h2>
+    <p>Hover your mouse over each box!</p>
+
+    <div class="container">
+      <div class="box translate">translate</div>
+      <div class="box rotate">rotate</div>
+      <div class="box scale">scale</div>
+      <div class="box skew">skew</div>
+    </div>
+  </body>
+</html>

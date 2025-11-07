@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Priority</title>
+  </head>
+  <body>
+    <div style="background-color: aqua">#1</div>
+    <div id="id-style" class="class-style">#2</div>
+    <div class="class-style">#3</div>
+    <div class="class-style2 class-style">#4</div>
+    <div>#5</div>
+    <ul>
+      <li class="li-class">#6</li>
+    </ul>
+    <div id="id-style2" class="class-style3">#7</div>
+  </body>
+</html>
+<style>
+  /* External CSS */
+  #id-style {
+    background-color: yellow;
+  }
+
+  .class-style {
+    background-color: lime;
+  }
+
+  .class-style2 {
+    background-color: orange;
+  }
+
+  ul li.li-class {
+    background-color: pink;
+  }
+
+  #id-style2.class-style3 {
+    background-color: violet;
+  }
+
+  div {
+    background-color: gray;
+  }
+</style>

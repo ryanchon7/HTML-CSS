@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Query Screen Size Example</title>
+    <style>
+      body {
+        background-color: lightgray; /* default background color */
+        color: black;
+        text-align: center;
+        padding: 50px;
+        font-size: 1.5rem;
+      }
+
+      /* For screens 1024px and above (Desktop) */
+      @media (min-width: 1024px) {
+        body {
+          background-color: gold;
+        }
+      }
+
+      /* For screens between 768px and 1023px (Tablet) */
+      @media (min-width: 768px) and (max-width: 1023px) {
+        body {
+          background-color: aqua;
+        }
+      }
+
+      /* For screens 767px or less (Mobile) */
+      @media (max-width: 767px) {
+        body {
+          background-color: lightcoral;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The background color changes depending on screen size</h1>
+    <p>Try resizing your browser window!</p>
+  </body>
+</html>

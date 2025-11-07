@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <html>
+    <meta charset="UTF-8" />
+    <title>Grid Layout application</title>
+    <style>
+        .layout{
+            display:grid;
+            /*grid template area: visually represents the layout structure of the screen*/
+            grid-template-areas:
+            "header header"
+            "sidebar content"
+            "footer footer";
+            /*first column is fixed wisdth 200px, second column takes up all remaining space*/
+            grid-template-columns: 200px 1fr;
+            /*first row is fixed height 100px, second row takes up all remaining space, third row is fixed height 80px*/
+            grid-template-rows: 100px 1fr 80px;
+            height: 100vh;
+            gap: 10px; 
+        }
+
+        .box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        .header {
+            grid-area: header;
+            background-color: #4CAF50;
+        }
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #2196F3;
+        }
+        .content {
+            grid-area: content;
+            background-color: #f44336;
+        }
+        .footer {
+            grid-area: footer;
+            background-color: #555555;
+        }
+    </style>
+  </head>
+  <body>
+    <div class="layout">
+      <div class="box header">Header</div>
+      <div class="box sidebar">Sidebar</div>
+      <div class="box content">Main Content</div>
+      <div class="box footer">Footer</div>
+    </div>
+  </body>
+</html>
+

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS</title>
+    <style>
+        /* tag selector */
+        h1 {
+          color: deeppink;
+          text-align: center;
+        }
+        /* id selector */
+        #student-list {
+          background-color: rgb(189, 149, 149);
+          padding: 10px;
+        }
+
+        /* class selector */
+        .highlight {
+          font-size: 14px;
+          font-weight: bold;
+        }
+
+        /* group selector */
+        p,
+        li {
+          background-color: gold;
+        }
+
+        /*attribute selector*/
+        a[href="https://www.naver.com"]
+        {
+          color: red;
+          font-weight: bold;
+        }
+
+        /*child selector*/
+        #student-list > li {
+          list-style-type: square;
+        }
+
+        /*decendent selector(including children)*/
+        #student-list p {color: grey front-style: italic;
+      }
+
+      /* sibling selector */
+      #selector + p {background-color: aqua;}
+
+      #selector ~ p {
+        /* normal */
+        font-size: 30px;}
+
+        /*pseudo-class selector*/
+        a:link {
+            text-decoration: none;
+        }
+        a:visited {
+            color: purple;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        a:active {
+            color: blue;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Selectors</h1>
+    <p class="highlight" id="selector">this is the first paragraph</p>
+    <p>this is the second paragraph</p>
+    <span class="highlight">this is the first sentence</span>
+    <hr />
+
+    <ul id="student-list">
+      <li>kimapple</li>
+      <li>banhana</li>
+      <li>orange</li>
+      <p>attendance</p>
+    </ul>
+
+    <hr />
+    <p><a href="https://www.naver.com">naver</a></p>
+  </body>
+</html>
